@@ -1,0 +1,15 @@
+/workspaces/lab2-uml-Adam/bin/Debug/net10.0/lab2-uml-Adam
+/workspaces/lab2-uml-Adam/bin/Debug/net10.0/lab2-uml-Adam.deps.json
+/workspaces/lab2-uml-Adam/bin/Debug/net10.0/lab2-uml-Adam.runtimeconfig.json
+/workspaces/lab2-uml-Adam/bin/Debug/net10.0/lab2-uml-Adam.dll
+/workspaces/lab2-uml-Adam/bin/Debug/net10.0/lab2-uml-Adam.pdb
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/lab2-uml-Adam.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/lab2-uml-Adam.AssemblyInfoInputs.cache
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/lab2-uml-Adam.AssemblyInfo.cs
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/lab2-uml-Adam.csproj.CoreCompileInputs.cache
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/lab2-uml-Adam.sourcelink.json
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/lab2-uml-Adam.dll
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/refint/lab2-uml-Adam.dll
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/lab2-uml-Adam.pdb
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/lab2-uml-Adam.genruntimeconfig.cache
+/workspaces/lab2-uml-Adam/obj/Debug/net10.0/ref/lab2-uml-Adam.dll
